@@ -1,0 +1,27 @@
+# Virtual environment
+venv/
+
+# Downloaded datasets (auto-downloaded by PyTorch/torchvision at runtime)
+**/data/MNIST/
+**/data/FashionMNIST/
+**/data/CIFAR*/
+
+# Large binary data files
+*.npy
+*.pt
+*.zip
+
+# macOS artifacts
+__MACOSX/
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
